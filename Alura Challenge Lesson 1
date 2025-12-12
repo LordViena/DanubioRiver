@@ -1,0 +1,15 @@
+alert ("Boas Vindas ao nosso Site.");
+let nome = "Lua";
+let idade = 25;
+let numeroDeVendas = 50;
+let saldoDisponivel = 1000;
+let mensagemDeErro =  "Erro! Preenchar todos os campos";
+alert (mensagemDeErro);
+let nome2 = prompt ("Quem é você, maldito?");
+let idade2 = prompt ("Sei, e quantos anos você tem?");
+if (idade2 >= "18") {
+    alert ("Show, você pode tirar habilitação");
+}
+else {
+    alert ("Você fede a leite, volte quando for mais velho");
+}
